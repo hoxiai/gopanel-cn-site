@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "versionCode": 1000000,
+  "theme": "panel-cn",
+  "themeSourceCommit": "24b1c975eded76290f9cc36852c3bc265db37664",
+  "apaySourceCommit": "97c73b4c3e4f4b7434a45385aba982f6d20dc652",
+  "siteSourceCommit": "24b1c975eded76290f9cc36852c3bc265db37664",
+  "localChanges": true,
+  "publishedAt": "2026-12-31T07:42:47.534Z"
+}
