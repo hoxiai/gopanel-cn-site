@@ -1,0 +1,1 @@
+import{S as e}from"./h5N_FAyI.js";import{d as t,a4 as o,a3 as r}from"./Dc2oKYWU.js";import"./DmeJg3gL.js";const _=t({__name:"terms",setup(a){return(s,m)=>(r(),o(e,{page:"terms"}))}});export{_ as default};

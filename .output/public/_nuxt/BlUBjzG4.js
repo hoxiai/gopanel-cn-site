@@ -1,1 +1,0 @@
-import{S as a}from"./DacGibRB.js";import{d as e,a4 as o,a3 as r}from"./Dc2oKYWU.js";import"./xqYb8mI_.js";const m=e({__name:"privacy",setup(t){return(p,c)=>(r(),o(a,{page:"privacy"}))}});export{m as default};

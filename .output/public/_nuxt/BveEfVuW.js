@@ -1,0 +1,1 @@
+import{S as e}from"./h5N_FAyI.js";import{d as o,a4 as r,a3 as a}from"./Dc2oKYWU.js";import"./DmeJg3gL.js";const m=o({__name:"refund",setup(t){return(n,p)=>(a(),r(e,{page:"refund"}))}});export{m as default};

@@ -1,0 +1,1 @@
+import{S as e}from"./h5N_FAyI.js";import{d as o,a4 as a,a3 as s}from"./Dc2oKYWU.js";import"./DmeJg3gL.js";const m=o({__name:"licenses",setup(t){return(n,r)=>(s(),a(e,{page:"licenses"}))}});export{m as default};
